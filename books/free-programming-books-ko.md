@@ -153,6 +153,7 @@
 
 * [<랭체인LangChain 노트> - LangChain 한국어 튜토리얼](https://wikidocs.net/book/14314) - 테디노트
 * [딥 러닝을 이용한 자연어 처리 입문](https://wikidocs.net/book/2155) - 유원준, 상준
+* [파운데이션 모델 엔지니어링](https://sungeuns.github.io/foundation-model-engineering/ko/) - Seongeun So (HTML) *( :construction: in process)*
 * [Pytorch로 시작하는 딥 러닝 입문](https://wikidocs.net/book/2788) - 유원준, 상준
 
 
@@ -222,7 +223,6 @@
 ### R
 
 * [Must Learning with R (개정판)](https://wikidocs.net/book/4315) - DoublekPark 외 1명
-* [The R Manuals (translated in Korean)](http://www.openstatistics.net/ko.html)
 
 
 ### Raspberry Pi
@@ -238,7 +238,6 @@
 ### Rust
 
 * [러스트 프로그래밍 언어](https://rinthel.github.io/rust-lang-book-ko/) - 스티브 클라브닉, 캐롤 니콜스
-* [예제로 배우는 Rust 프로그래밍](http://rust-lang.xyz)
 * [파이썬과 비교하며 배우는 러스트 프로그래밍](https://indosaram.github.io/rust-python-book/) - 윤인도
 * [Comprehensive Rust](https://google.github.io/comprehensive-rust/ko/index.html)
 * [The Rust Programming Language](https://doc.rust-kr.org/title-page.html)
