@@ -71,7 +71,7 @@
 
 * [Báječný svět elektronického podpisu](https://knihy.nic.cz) - Jiří Peterka (PDF, EPUB, MOBI)
 * [Buď pánem svého prostoru](https://knihy.nic.cz) - Linda McCarthy a Denise Weldon-Siviy (PDF)
-* [Výkladový slovník Kybernetické bezpečnosti](https://www.cybersecurity.cz/data/slovnik_v310.pdf) - Petr Jirásek, Luděk Novák, Josef Požár (PDF)
+* [Výkladový slovník Kybernetické bezpečnosti](https://web.archive.org/web/20250807002441/https://www.cybersecurity.cz/data/slovnik_v310.pdf) - Petr Jirásek, Luděk Novák, Josef Požár (PDF) *( :card_file_box: archived)*
 
 
 #### Matematika
@@ -129,7 +129,7 @@
 
 ### Python
 
-* [Ponořme se do Pythonu 3](https://knihy.nic.cz/files/nic/edice/mark_pilgrim_dip3_ver3.pdf) - Mark Pilgrim (PDF)
+* [Ponořme se do Pythonu 3](https://knihy.nic.cz/media/filer_public/65/de/65de554f-506f-4e9f-80d4-a609e3c37213/ponorme_se_do_pythonu_3.pdf) - Mark Pilgrim (PDF)
 * [Učebnice jazyka Python](http://i.iinfo.cz/files/root/k/Ucebnice_jazyka_Python.pdf) (PDF)
 
 
