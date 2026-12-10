@@ -50,6 +50,7 @@
 
 ### <a id="cpp"></a>C++
 
+* [C++ Başvuru Kitabı](https://github.com/Ahmopasha/cppofplepa/releases/latest) - Ahmet Kandemir Pehlivanlı (PDF) (CC BY-NC-ND)
 * [C++ Dersleri](https://www.yusufsezer.com.tr/cpp-dersleri/) - Yusuf Sezer
 
 
@@ -94,7 +95,6 @@
 
 ### HTML and CSS
 
-* [CSS Giriş](http://sercaneraslan.com/css/) - Sercan Eraslan
 * [HTML'e Giriş](http://www.htmldersleri.org)
 * [HTML'e Yolculuk](https://www.github.com/paufsc/journey-to-html)
 
