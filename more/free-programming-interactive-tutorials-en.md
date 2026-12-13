@@ -68,6 +68,7 @@
 ### Bash
 
 * [Bash Tutorial](https://www.w3schools.com/bash/) - W3Schools
+* [GameShell](https://github.com/phyver/GameShell) - Pierre Hyvernat, Rodolphe Lepigre
 * [Help messages will explain everything](https://explainshell.com) - explainshell
 * [Learn Shell Programming](http://www.learnshell.org) - learnshell
 
@@ -224,6 +225,7 @@
 
 * [Interactive Vim Tutorial](https://openvim.com) - Henrik Huttunen
 * [nvim-edu](https://s3onghyun.github.io/nvim-edu/) - s3onghyun
+* [Vimtutor online](https://www.vimninja.com/vimtutor) - VimNinja
 
 
 #### Bootstrap
@@ -396,6 +398,7 @@
 
 ### PostgreSQL
 
+* [PostgreSQL Exercises](https://pgexercises.com) - Alisdair Owens (CC BY-SA)
 * [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
 * [PostgreSQL Tutorial](https://www.w3schools.com/postgresql/) - W3Schools
 
@@ -491,6 +494,7 @@
 * [Select Star SQL](https://selectstarsql.com) - Zi Chong Kao (CC BY-SA)
 * [SQL at Codecademy](https://www.codecademy.com/courses/learn-sql)
 * [SQL Introduction](https://a1lab.tech/sql/introduction) - A1Lab
+* [SQL Murder Mystery](https://mystery.knightlab.com) - Joon Park, Cathy He
 * [SQL Server Tutorial](https://www.tutlane.com/tutorial/sql-server) - tutlane
 * [SQL Teaching](https://www.sqlteaching.com)
 * [SQL Terminal Simulator](https://devops-daily.com/games/sql-terminal-simulator) - DevOps Daily
