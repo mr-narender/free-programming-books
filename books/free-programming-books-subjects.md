@@ -506,6 +506,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 * [The Mathematical Engineering of Deep Learning](https://deeplearningmath.org) - Benoit Liquet, Sarat Moka, Yoni Nazarathy
 * [The Mechanics of Machine Learning](https://mlbook.explained.ai) - Terence Parr, Jeremy Howard
 * [Top 10 Machine Learning Algorithms Every Engineer Should Know](https://www.dezyre.com/article/top-10-machine-learning-algorithms/202) - Binny Mathews, Omair Aasim
+* [Understanding Deep Learning](https://udlbook.github.io/udlbook/) - Simon J.D. Prince (PDF) (CC BY-NC-ND)
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning) - Shai Shalev-Shwartz, Shai Ben-David
 * [User Guide - scikit-learn](https://scikit-learn.org/stable/user_guide.html) - Scikit-learn developers (HTML) (BSD)
 
@@ -770,6 +771,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 * [Networking! ACK!](https://wizardzines.com/zines/networking/) - Julia Evans (PDF)
 * [PyNet: Build your own networking library in Python](https://robcox2910.github.io/pynet/) - Rob Cox (HTML)
 * [Securing Wireless Networks for the Home User Guide](https://mohamedation.com/securing-wifi/en/) - Mohamed Adel (HTML)
+* [Surly: The Surl and Curl Cookbook](https://surly.ohreallymedia.com) - Stewart Rogers (HTML) *( :construction: in process)* (CC BY-ND)
 * [The TCP/IP Guide](http://www.tcpipguide.com/free/t_toc.htm)
 * [Understanding IP Addressing: Everything you ever wanted to know](http://pages.di.unipi.it/ricci/501302.pdf) (PDF)
 * [ZeroMQ Guide](https://zguide.zeromq.org)
