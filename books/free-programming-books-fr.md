@@ -121,7 +121,7 @@
 ### C / C++
 
 * [Cours de C/C++](http://casteyde.christian.free.fr/cpp/cours/online/book1.html) - Christian Casteyde
-* [Guide pour la programmation réseaux de Beej's - Utilisation des sockets Internet](http://vidalc.chez.com/lf/socket.html) - Brian "Beej Jorgensen" Hall (HTML)
+* [Guide pour la programmation réseaux de Beej's - Utilisation des sockets Internet](https://web.archive.org/web/20260101234750/http://vidalc.chez.com/lf/socket.html) - Brian "Beej Jorgensen" Hall (HTML) *( :card_file_box: archived)*
 * [Le C en 20 heures](http://framabook.org/le-c-en-20-heures-2/) - Eric Berthomier, Daniel Schang
 * [Programmation en Langage C et Systèmes Informatiques](https://sites.uclouvain.be/SystInfo/notes/Theorie/) - O. Bonaventure, E. Riviere, G. Detal, C. Paasch
 
@@ -141,11 +141,11 @@
 
 ### Fortran
 
-* [IDRIS adaptation of the Fortran 77 manual](http://www.idris.fr/formations/fortran/fortran-77.html) - IDRIS, Hervé Delouis, Patrick Corde (HTML)
-* [IDRIS Formations Fortran: documentation](http://www.idris.fr/formations/fortran/) (HTML)
-    * [Fortran_Avancé : "Fortran : apports des normes 90 et 95 avec quelques aspects de la norme 2003" (2ème niveau)](http://www.idris.fr/media/formations/fortran/idris_fortran_avance_cours.pdf) - Patrick Corde, Hervé Delouis (PDF) ([:package: travaux pratiques](http://www.idris.fr/media/formations/fortran/idris_fortran_avance_tp.tar.gz))
-    * [Fortran_Base : "Fortran : notions de base" (1er niveau)](http://www.idris.fr/media/formations/fortran/idris_fortran_base_cours.pdf) - Anne Fouilloux, Patrick Corde (PDF) ([:package: examples du support](http://www.idris.fr/media/formations/fortran/idris_fortran_base_exemples.tar.gz), [:package: travaux pratiques](http://www.idris.fr/media/formations/fortran/idris_fortran_base_tp.tar.gz))
-    * [Fortran_Expert : "Fortran : apports de la norme 2003 avec quelques aspects de la norme 2008"](http://www.idris.fr/media/formations/fortran/idris_fortran_expert_cours.pdf) - Patrick Corde, Hervé Delouis (PDF) ([:package: examples du support](http://www.idris.fr/media/formations/fortran/idris_fortran_expert_exemples.tar.gz), [:package: travaux pratiques](http://www.idris.fr/media/formations/fortran/idris_fortran_expert_tp.tar.gz))
+* [IDRIS adaptation of the Fortran 77 manual](https://web.archive.org/web/20260212194741/http://www.idris.fr/formations/fortran/fortran-77.html) - IDRIS, Hervé Delouis, Patrick Corde (HTML) *( :card_file_box: archived)*
+* [IDRIS Formations Fortran: documentation](https://web.archive.org/web/20260312175623/http://www.idris.fr/formations/fortran/) (HTML) *( :card_file_box: archived)*
+    * [Fortran_Avancé : "Fortran : apports des normes 90 et 95 avec quelques aspects de la norme 2003" (2ème niveau)](https://web.archive.org/web/20241002000305/http://www.idris.fr/media/formations/fortran/idris_fortran_avance_cours.pdf) - Patrick Corde, Hervé Delouis (PDF) ([:package: travaux pratiques](https://web.archive.org/web/20241001194531/http://www.idris.fr/media/formations/fortran/idris_fortran_avance_tp.tar.gz)) *( :card_file_box: archived)*
+    * [Fortran_Base : "Fortran : notions de base" (1er niveau)](https://web.archive.org/web/20241001224216/http://www.idris.fr/media/formations/fortran/idris_fortran_base_cours.pdf) - Anne Fouilloux, Patrick Corde (PDF) ([:package: examples du support](https://web.archive.org/web/20241002024227/http://www.idris.fr/media/formations/fortran/idris_fortran_base_exemples.tar.gz), [:package: travaux pratiques](https://web.archive.org/web/20241001165112/http://www.idris.fr/media/formations/fortran/idris_fortran_base_tp.tar.gz)) *( :card_file_box: archived)*
+    * [Fortran_Expert : "Fortran : apports de la norme 2003 avec quelques aspects de la norme 2008"](https://web.archive.org/web/20241002033949/http://www.idris.fr/media/formations/fortran/idris_fortran_expert_cours.pdf) - Patrick Corde, Hervé Delouis (PDF) ([:package: examples du support](https://web.archive.org/web/20241001220204/http://www.idris.fr/media/formations/fortran/idris_fortran_expert_exemples.tar.gz), [:package: travaux pratiques](https://web.archive.org/web/20241001181459/http://www.idris.fr/media/formations/fortran/idris_fortran_expert_tp.tar.gz)) *( :card_file_box: archived)*
 
 
 ### Git
@@ -268,12 +268,13 @@
 
 ### Processing
 
-* [Processing](https://fr.flossmanuals.net/processing/) - Œuvre collective (HTML)
+* [Processing](https://web.archive.org/web/20140529103131/https://fr.flossmanuals.net/processing/) - Œuvre collective (HTML) *( :card_file_box: archived)*
 
 
 ### Python
 
 * [Apprendre à programmer avec Python](https://inforef.be/swi/python.htm) - Gerard Swinnen, `trl.:` Péter Daróczy, Hichem Razgallah, Mohamed Amine et al. (HTML, PDF, EPUB, ODT) (CC BY-NC-SA)
+* [Introduction à la programmation Python](https://uotinitiative.org/fr/en-introduction-to-python-programming-2b1fl) - Udayan Das, Aubrey Lawson, Chris Mayfield, Narges Norouzi, `trl.:` Universal Open Textbook Initiative (HTML) (CC BY)
 * [Le guide de l’auto-stoppeur pour Python!](https://python-guide-fr.readthedocs.io/fr/latest/) - Kenneth Reitz (HTML, PDF) (CC BY-NC-SA)
 * [Une introduction à Python 3](https://web.archive.org/web/20250204070442if_/https://perso.limsi.fr/pointal/python:courspython3) - Bob Cordeau, Laurent Pointali (CC BY-NC-SA) *( :card_file_box: archived)*
 
@@ -291,7 +292,7 @@
 
 ### Rocq Prover
 
-* [Le Coq'Art (V8)](http://www.labri.fr/perso/casteran/CoqArt/) - Yves Bertot, Pierre Castéran
+* [Le Coq'Art (V8)](https://www.labri.fr/perso/casteran/CoqArt/) - Yves Bertot, Pierre Castéran
 
 
 ### Ruby

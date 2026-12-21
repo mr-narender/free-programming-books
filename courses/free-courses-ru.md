@@ -1,6 +1,6 @@
-### Cодержание
+### Содержание
 
-* [Дизайн и Aрхитектура](#design-architecture)
+* [Дизайн и Архитектура](#design-architecture)
 * [C#](#csharp)
 * [C++](#cpp)
 * [Clojure](#clojure)
@@ -22,16 +22,17 @@
 * [R](#r)
 * [Ruby](#ruby)
 * [Rust](#rust)
+* [SQL](#sql)
 
 
 ### Уровни
 
-BEG - Hовичок. Основы.    
-INT - Cредний. Расширенные возможности.    
+BEG - Новичок. Основы.    
+INT - Средний. Расширенные возможности.    
 ADV - Продвинутый. Тонкости.
 
 
-### <a id="design-architecture"></a>Дизайн и Aрхитектура
+### <a id="design-architecture"></a>Дизайн и Архитектура
 
 * [Туториал по SOLID](https://ota-solid.now.sh) - Саша Беспоясов и Артём Самофалов (INT)
 
@@ -170,9 +171,14 @@ ADV - Продвинутый. Тонкости.
 * ["Поколение Python": курс для начинающих](https://stepik.org/course/58852) - Тимур Гуев, Руслан Чаниев, Анри Табуев (Stepik) (BEG)
 * ["Поколение Python": курс для продвинутых](https://stepik.org/course/68343) - Тимур Гуев, Руслан Чаниев, Благотворительный фонд "Айкью Опшн" (Stepik) (INT)
 * [Программирование на Python](https://stepik.org/course/67) - Тимофей Бондарев, Павел Федотов (Stepik) (BEG)
+* [PROкод: курс по Python для начинающих](https://stepik.org/course/223120) - PROкод (Stepik) (BEG)
+* [PROкод: продвинутый курс по Python](https://stepik.org/course/225142) - PROкод (Stepik) (INT)
+* [PROкод: HTTP и REST API на Python для начинающих](https://stepik.org/course/300030) - PROкод (Stepik) (BEG)
 * [Python: быстрый старт](http://dfedorov.spb.ru/python3) - Дмитрий Фёдоров (BEG)
 * [Python для начинающих](https://ru.code-basics.com/languages/python) - Code-basics (BEG)
+* [Python на практике: Каникулы Багги. Пайтландия](https://stepik.org/course/294049) - PROкод (Stepik) (BEG)
 * [Python: основы и применение](https://stepik.org/course/512) - Константин Зайцев, Антон Гардер (Stepik) (INT)
+* [Python с нуля: Пайтландия. Книга 1](https://stepik.org/course/279318) - PROкод (Stepik) (BEG)
 
 
 ### R
@@ -193,3 +199,10 @@ ADV - Продвинутый. Тонкости.
 
 * [Введение в Rust](https://stepik.org/course/228001) - Stepik (BEG)
 * [Rust: Начальный уровень](https://stepik.org/course/195449) - Stepik (BEG)
+
+
+### SQL
+
+* [JOIN в SQL простым языком](https://stepik.org/course/302901) - Илья Калакуцкий (Stepik) (BEG)
+* [SQL с нуля: 40 задач на базе маркетплейса](https://stepik.org/course/307511) - Алексей Смоленков (Stepik) (BEG)
+* [SQL с нуля для начинающих](https://stepik.org/course/302924) - Илья Калакуцкий (Stepik) (BEG)
