@@ -2416,7 +2416,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [The Rustc Book](https://doc.rust-lang.org/rustc) (HTML)
 * [The Rustonomicon](https://doc.rust-lang.org/nomicon) (HTML)
 * [Why Rust?](https://www.oreilly.com/content/why-rust) (HTML)
-* [Zero to Beginner Rust](https://dogukancengiz.com/assets/Zero-to-Beginner-Rust.pdf) - Muhammed Doğukan Cengiz (PDF)
+* [Zero to Beginner Rust](https://dogukancengiz.com/assets/files/zero-to-beginner-rust.pdf) - Muhammed Doğukan Cengiz (PDF)
 
 
 ### Sage
@@ -2560,6 +2560,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Oracle Database Notes for Professionals](https://goalkicker.com/OracleDatabaseBook/OracleDatabaseNotesForProfessionals.pdf) Compiled from StackOverflow Documentation (PDF)
 * [Oracle8i Concepts: Chapter 15 - SQL and PL/SQL](https://docs.oracle.com/cd/A87860_01/doc/server.817/a76965/c14sqlpl.htm#5943) - Lefty Leverenz, Diana Rehfield, Cathy Baird (HTML)
 * [SQL For Web Nerds](http://philip.greenspun.com/sql/) - Philip Greenspun (HTML)
+* [SQL Interview Preparation Handbook](https://programmingvalley.com/book/sql-interview-preparation-handbook-from-basics-to-advanced/) - Amr Abdelkarem (PDF)
 * [SQL Notes for Professionals](http://goalkicker.com/SQLBook/) - Compiled from StackOverflow Documentation (PDF)
 * [SQL Queries Succinctly](https://www.syncfusion.com/ebooks/sql_queries_succinctly) - Nick Harrison (PDF)
 * [SQL Tutorial](https://www.scaler.com/topics/sql/) - Scaler
